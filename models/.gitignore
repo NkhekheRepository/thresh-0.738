@@ -1,0 +1,11 @@
+# Keep the frozen meta-labeler model committed (required to run without retraining)
+# kline_data/ is regenerable via scripts/fetch_historical_klines.py — do not commit
+kline_data/
+
+# Large intermediate training artifacts (regenerable) — do not commit
+labeled_features.csv
+labeled_signals.csv
+
+# Local artifact snapshots (K10/K30 known-good copies) — do not commit
+backup_k10/
+backup_k30/

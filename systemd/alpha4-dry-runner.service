@@ -1,0 +1,20 @@
+[Unit]
+Description=Alpha 4 Dry Mode Runner (ALPHA4-E001, RESEARCH, DRY/TESTNET, SIM ONLY - no capital)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/nkhekhe/alpha_system
+Environment=PYTHONUNBUFFERED=1
+Environment=TRADING_MODE=testnet
+Environment=BINANCE_USE_LIVE=false
+Environment=BINANCE_USE_TESTNET=true
+Environment=BINANCE_DEMO_LIVE=false
+Environment=ALPHA4_TESTNET_LIVE=false
+ExecStart=/usr/bin/python3 /home/nkhekhe/alpha_system/alpha4_dry_runner.py --leverage 20
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=default.target

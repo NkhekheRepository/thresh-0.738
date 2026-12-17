@@ -1,0 +1,215 @@
+{
+  "oof_metrics": {
+    "oof_auc": 0.5515133335013573,
+    "oof_accuracy": 0.5509522667528625,
+    "oof_precision": 0.6857802055407416,
+    "oof_recall": 0.5788987850400147,
+    "oof_n_samples": 6042057,
+    "oof_n_positive": 3953052,
+    "oof_n_negative": 2089005
+  },
+  "fold_metrics": [
+    {
+      "fold0_auc": 0.5238104784068853,
+      "fold0_accuracy": 0.4865571399134897,
+      "fold0_precision": 0.6496116528239748,
+      "fold0_recall": 0.39184307468376,
+      "fold0_n_samples": 1208411,
+      "fold0_n_positive": 757099,
+      "fold0_n_negative": 451312,
+      "best_threshold": 0.5,
+      "best_f1_train": 0.6421142759597719
+    },
+    {
+      "fold1_auc": 0.5632329704342549,
+      "fold1_accuracy": 0.5533398818779373,
+      "fold1_precision": 0.7009763372745583,
+      "fold1_recall": 0.569049208974319,
+      "fold1_n_samples": 1208411,
+      "fold1_n_positive": 801175,
+      "fold1_n_negative": 407236,
+      "best_threshold": 0.5,
+      "best_f1_train": 0.6308911243048505
+    },
+    {
+      "fold2_auc": 0.5544774089234912,
+      "fold2_accuracy": 0.5479071276246245,
+      "fold2_precision": 0.6881487909344446,
+      "fold2_recall": 0.5634363281057059,
+      "fold2_n_samples": 1208411,
+      "fold2_n_positive": 789587,
+      "fold2_n_negative": 418824,
+      "best_threshold": 0.5,
+      "best_f1_train": 0.6336975670142362
+    },
+    {
+      "fold3_auc": 0.5534807530941066,
+      "fold3_accuracy": 0.605108692324052,
+      "fold3_precision": 0.6939494695471332,
+      "fold3_recall": 0.7381210885760571,
+      "fold3_n_samples": 1208411,
+      "fold3_n_positive": 812364,
+      "fold3_n_negative": 396047,
+      "best_threshold": 0.5,
+      "best_f1_train": 0.6151344407115343
+    },
+    {
+      "fold4_auc": 0.5502794882722415,
+      "fold4_accuracy": 0.5618484739902666,
+      "fold4_precision": 0.683060830978103,
+      "fold4_recall": 0.6197316690778695,
+      "fold4_n_samples": 1208413,
+      "fold4_n_positive": 792827,
+      "fold4_n_negative": 415586,
+      "best_threshold": 0.5,
+      "best_f1_train": 0.6227969927521667
+    }
+  ],
+  "best_threshold": 0.5,
+  "feature_importance": [
+    {
+      "feature": "atr_14",
+      "importance": 0.24050000476126815
+    },
+    {
+      "feature": "bb_width",
+      "importance": 0.19976138376714522
+    },
+    {
+      "feature": "range_ratio",
+      "importance": 0.14601202268647145
+    },
+    {
+      "feature": "vol_50",
+      "importance": 0.0704865377303677
+    },
+    {
+      "feature": "price_vs_ma200",
+      "importance": 0.057131980447290606
+    },
+    {
+      "feature": "ma100_ma50_cross",
+      "importance": 0.057033610489028004
+    },
+    {
+      "feature": "vol_20",
+      "importance": 0.02649769533861929
+    },
+    {
+      "feature": "price_vs_ma100",
+      "importance": 0.02627805195370005
+    },
+    {
+      "feature": "ret_50",
+      "importance": 0.02313672587081218
+    },
+    {
+      "feature": "ret_5",
+      "importance": 0.022183657857202537
+    },
+    {
+      "feature": "hour_cos",
+      "importance": 0.016467424944424415
+    },
+    {
+      "feature": "momentum_accel",
+      "importance": 0.01616224455339551
+    },
+    {
+      "feature": "hour_sin",
+      "importance": 0.011125024536946512
+    },
+    {
+      "feature": "ret_10",
+      "importance": 0.010272120699142304
+    },
+    {
+      "feature": "vol_10",
+      "importance": 0.009460891381813975
+    },
+    {
+      "feature": "price_vs_ma50",
+      "importance": 0.008299822861047834
+    },
+    {
+      "feature": "price_vs_ma20",
+      "importance": 0.007696936929321231
+    },
+    {
+      "feature": "ma50_ma20_cross",
+      "importance": 0.007601711126852374
+    },
+    {
+      "feature": "trend_slope",
+      "importance": 0.006307580232622654
+    },
+    {
+      "feature": "macd",
+      "importance": 0.00418826501028056
+    },
+    {
+      "feature": "dow_sin",
+      "importance": 0.004168255470715639
+    },
+    {
+      "feature": "ret_20",
+      "importance": 0.004128577844992858
+    },
+    {
+      "feature": "rsi_14",
+      "importance": 0.004109399711735792
+    },
+    {
+      "feature": "vol_spike",
+      "importance": 0.0030709855762810823
+    },
+    {
+      "feature": "vol_ratio_50",
+      "importance": 0.0029019875237387897
+    },
+    {
+      "feature": "vol_ratio_20",
+      "importance": 0.0022853599469863204
+    },
+    {
+      "feature": "macd_signal",
+      "importance": 0.002154877359231754
+    },
+    {
+      "feature": "close_position",
+      "importance": 0.0021295594260915232
+    },
+    {
+      "feature": "rsi_7",
+      "importance": 0.0017009993888410827
+    },
+    {
+      "feature": "dow_cos",
+      "importance": 0.0015191407411330707
+    },
+    {
+      "feature": "macd_hist",
+      "importance": 0.0012538293148490467
+    },
+    {
+      "feature": "ll_streak_5",
+      "importance": 0.0010611245326150427
+    },
+    {
+      "feature": "bb_pos",
+      "importance": 0.0010349675090604333
+    },
+    {
+      "feature": "vol_ratio_10",
+      "importance": 0.0009391314036832718
+    },
+    {
+      "feature": "hh_streak_5",
+      "importance": 0.0008527427686428174
+    },
+    {
+      "feature": "consec_direction",
+      "importance": 8.536830364894086e-05
+    }
+  ]
+}

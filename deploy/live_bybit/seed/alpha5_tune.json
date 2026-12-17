@@ -1,0 +1,17 @@
+{
+  "threshold": 0.738,
+  "updated_by": "operator-2026-12-16",
+  "reason": "OPERATOR: raise meta threshold 0.725 -> 0.738 (2026-12-16). Do not lower to force trades.",
+  "universe_size": 60,
+  "mc_params": {
+    "K": 60,
+    "H": 50000,
+    "TP": 0.053,
+    "SL": -0.028,
+    "max_open": 10,
+    "cooldown": 50,
+    "stake": 0.12,
+    "leverage": 20
+  },
+  "ts": "2026-12-16T05:50:00"
+}

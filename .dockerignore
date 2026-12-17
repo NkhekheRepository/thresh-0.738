@@ -1,0 +1,9 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+dry_data
+.env
+*.log
+.pytest_cache

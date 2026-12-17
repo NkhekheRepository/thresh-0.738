@@ -1,0 +1,8 @@
+epoch,change,source,impact
+2026-09-04,H 100->75 TP3.5%->2.5% SL2% 6-sym,ADR-0002 / 9cf04f4,superseded
+2026-09-07,H 75->100 K60 TP3% SL1.5% threshold 0.57 $10 live,ADR-0004 / dc0caf7,current basis
+2026-09-12,universe 10->48 model sha 1091b967 OOF AUC 0.572 threshold 0.61,5c52b51,live model
+2026-09-14,stake 20%->12% half-Kelly 2.4x notional,29eeaf2,active sizing
+2026-09-14,H100 consistency (was 600 bars),eaf05dd,runner/meta/config aligned
+2026-09-15,DD halt 50%->100% (disabled),user directive,effective halt off
+2026-09-15,AUDIT_MODE=True enforced,forensic audit,blocks mutations/orders

@@ -1,0 +1,1018 @@
+{
+"ts": 1796530618.6658163,
+"median_count": 153003,
+"symbols": {
+"ICPUSDT": {
+"count": 282880,
+"quoteVolume": 36942394.048,
+"freq_rel": 1.8488526368764011
+},
+"ONDOUSDT": {
+"count": 513522,
+"quoteVolume": 56851903.53815,
+"freq_rel": 3.35628713162487
+},
+"SUIUSDT": {
+"count": 1469147,
+"quoteVolume": 217682289.23654,
+"freq_rel": 9.602079697783704
+},
+"SAHARAUSDT": {
+"count": 169047,
+"quoteVolume": 7518498.149886,
+"freq_rel": 1.104860689006098
+},
+"BARDUSDT": {
+"count": 130839,
+"quoteVolume": 3836732.90517,
+"freq_rel": 0.8551400952922492
+},
+"ESPUSDT": {
+"count": 130218,
+"quoteVolume": 4101820.06359,
+"freq_rel": 0.851081351346052
+},
+"NILUSDT": {
+"count": 94852,
+"quoteVolume": 3430041.042326,
+"freq_rel": 0.6199355568191474
+},
+"WUSDT": {
+"count": 173540,
+"quoteVolume": 6451221.3104097,
+"freq_rel": 1.1342261262851054
+},
+"MTLUSDT": {
+"count": 39126,
+"quoteVolume": 1082479.128,
+"freq_rel": 0.2557204760690967
+},
+"GRTUSDT": {
+"count": 76558,
+"quoteVolume": 3466481.76228,
+"freq_rel": 0.5003692738050888
+},
+"BANANAS31USDT": {
+"count": 124290,
+"quoteVolume": 3093437.245733,
+"freq_rel": 0.8123370129997451
+},
+"TAOUSDT": {
+"count": 1321220,
+"quoteVolume": 129848386.89,
+"freq_rel": 8.635255517865662
+},
+"ERAUSDT": {
+"count": 130850,
+"quoteVolume": 4907963.58401,
+"freq_rel": 0.8552119893073992
+},
+"OPGUSDT": {
+"count": 102399,
+"quoteVolume": 3772727.0018,
+"freq_rel": 0.6692613870316269
+},
+"XVGUSDT": {
+"count": 119377,
+"quoteVolume": 4456668.420179,
+"freq_rel": 0.7802265315059181
+},
+"LITUSDT": {
+"count": 1078717,
+"quoteVolume": 56265907.82054,
+"freq_rel": 7.050299667326785
+},
+"HUMAUSDT": {
+"count": 138139,
+"quoteVolume": 5749899.256929,
+"freq_rel": 0.9028515780736326
+},
+"SUPERUSDT": {
+"count": 87691,
+"quoteVolume": 2426099.66628,
+"freq_rel": 0.573132552956478
+},
+"EDUUSDT": {
+"count": 132901,
+"quoteVolume": 4955119.55162,
+"freq_rel": 0.8686169552231002
+},
+"APTUSDT": {
+"count": 453518,
+"quoteVolume": 41949286.96906,
+"freq_rel": 2.964111814801017
+},
+"SXTUSDT": {
+"count": 92684,
+"quoteVolume": 2739668.259549,
+"freq_rel": 0.6057659000150324
+},
+"JUPUSDT": {
+"count": 334154,
+"quoteVolume": 25195218.7269,
+"freq_rel": 2.183970248949367
+},
+"LDOUSDT": {
+"count": 212536,
+"quoteVolume": 14477173.8511,
+"freq_rel": 1.38909694581152
+},
+"ENAUSDT": {
+"count": 1901890,
+"quoteVolume": 205932101.70083,
+"freq_rel": 12.43040986124455
+},
+"NOMUSDT": {
+"count": 64482,
+"quoteVolume": 3456911.557906,
+"freq_rel": 0.4214427168094743
+},
+"MOVRUSDT": {
+"count": 127505,
+"quoteVolume": 3856956.532793,
+"freq_rel": 0.833349672882231
+},
+"IOTAUSDT": {
+"count": 208276,
+"quoteVolume": 9145880.726841,
+"freq_rel": 1.3612543544897813
+},
+"COMPUSDT": {
+"count": 582525,
+"quoteVolume": 43211583.0,
+"freq_rel": 3.807278288661007
+},
+"BERAUSDT": {
+"count": 172009,
+"quoteVolume": 10021122.957996,
+"freq_rel": 1.124219786540133
+},
+"FILUSDT": {
+"count": 768999,
+"quoteVolume": 75248257.03125,
+"freq_rel": 5.026038705123429
+},
+"XLMUSDT": {
+"count": 919672,
+"quoteVolume": 103279542.22082,
+"freq_rel": 6.010810245550741
+},
+"QNTUSDT": {
+"count": 548722,
+"quoteVolume": 38147546.955,
+"freq_rel": 3.586347980104965
+},
+"TUTUSDT": {
+"count": 87046,
+"quoteVolume": 2884769.89596,
+"freq_rel": 0.5689169493408626
+},
+"GALAUSDT": {
+"count": 146052,
+"quoteVolume": 12016921.052196,
+"freq_rel": 0.9545695182447403
+},
+"JTOUSDT": {
+"count": 159929,
+"quoteVolume": 9142352.4336,
+"freq_rel": 1.0452670862662823
+},
+"ALTUSDT": {
+"count": 77093,
+"quoteVolume": 2375631.166427,
+"freq_rel": 0.5038659372692039
+},
+"CAKEUSDT": {
+"count": 224703,
+"quoteVolume": 9008082.0061,
+"freq_rel": 1.468618262387012
+},
+"ASTERUSDT": {
+"count": 783317,
+"quoteVolume": 53626334.1873,
+"freq_rel": 5.119618569570531
+},
+"LSKUSDT": {
+"count": 175659,
+"quoteVolume": 5592379.27635,
+"freq_rel": 1.1480755279308248
+},
+"SANDUSDT": {
+"count": 166518,
+"quoteVolume": 9754838.77814,
+"freq_rel": 1.0883316013411501
+},
+"DYDXUSDT": {
+"count": 198026,
+"quoteVolume": 4605684.969026,
+"freq_rel": 1.2942622040090717
+},
+"ETCUSDT": {
+"count": 332452,
+"quoteVolume": 37168661.909,
+"freq_rel": 2.1728462840597897
+},
+"PYTHUSDT": {
+"count": 243497,
+"quoteVolume": 11595114.52755,
+"freq_rel": 1.5914524551806173
+},
+"ZAMAUSDT": {
+"count": 177287,
+"quoteVolume": 7273860.49438,
+"freq_rel": 1.1587158421730293
+},
+"LAUSDT": {
+"count": 73643,
+"quoteVolume": 3036924.698496,
+"freq_rel": 0.4813173597903309
+},
+"VANAUSDT": {
+"count": 499142,
+"quoteVolume": 30118592.550663,
+"freq_rel": 3.262302046365104
+},
+"POLUSDT": {
+"count": 225382,
+"quoteVolume": 10976860.17272,
+"freq_rel": 1.4730560838676365
+},
+"MEGAUSDT": {
+"count": 196988,
+"quoteVolume": 8738814.3693,
+"freq_rel": 1.2874780233067324
+},
+"IOSTUSDT": {
+"count": 141564,
+"quoteVolume": 4355629.5607496,
+"freq_rel": 0.9252367600635282
+},
+"SKYUSDT": {
+"count": 205459,
+"quoteVolume": 11904384.74722,
+"freq_rel": 1.3428429507918145
+},
+"THETAUSDT": {
+"count": 81706,
+"quoteVolume": 5595552.3602,
+"freq_rel": 0.5340156728953027
+},
+"ORCAUSDT": {
+"count": 53803,
+"quoteVolume": 3891446.6009,
+"freq_rel": 0.3516466997379136
+},
+"GTCUSDT": {
+"count": 111438,
+"quoteVolume": 3115052.512202,
+"freq_rel": 0.728338660026274
+},
+"RLCUSDT": {
+"count": 96449,
+"quoteVolume": 3867796.9114,
+"freq_rel": 0.6303732606550199
+},
+"KMNOUSDT": {
+"count": 82040,
+"quoteVolume": 3708270.71071,
+"freq_rel": 0.53619863662804
+},
+"AXSUSDT": {
+"count": 146300,
+"quoteVolume": 6036972.9097,
+"freq_rel": 0.9561904014953955
+},
+"RESOLVUSDT": {
+"count": 93605,
+"quoteVolume": 3816220.84724,
+"freq_rel": 0.6117853898289576
+},
+"KITEUSDT": {
+"count": 196065,
+"quoteVolume": 6124747.85045,
+"freq_rel": 1.2814454618536892
+},
+"AEROUSDT": {
+"count": 222539,
+"quoteVolume": 16967650.16688,
+"freq_rel": 1.4544747488611334
+},
+"ARKMUSDT": {
+"count": 69838,
+"quoteVolume": 3041846.64038,
+"freq_rel": 0.4564485663679797
+},
+"ZKUSDT": {
+"count": 761183,
+"quoteVolume": 41670506.26492,
+"freq_rel": 4.9749547394495535
+},
+"MORPHOUSDT": {
+"count": 309699,
+"quoteVolume": 12659383.54407,
+"freq_rel": 2.0241367816317326
+},
+"PEOPLEUSDT": {
+"count": 130747,
+"quoteVolume": 4438313.4432,
+"freq_rel": 0.8545387998928126
+},
+"LUMIAUSDT": {
+"count": 179787,
+"quoteVolume": 3706900.380432,
+"freq_rel": 1.1750553910707633
+},
+"SUSDT": {
+"count": 160358,
+"quoteVolume": 7925457.05199,
+"freq_rel": 1.0480709528571335
+},
+"SOMIUSDT": {
+"count": 70508,
+"quoteVolume": 3646862.6194,
+"freq_rel": 0.4608275654725724
+},
+"LINKUSDT": {
+"count": 1110743,
+"quoteVolume": 180947517.375,
+"freq_rel": 7.259615824526317
+},
+"IOUSDT": {
+"count": 49977,
+"quoteVolume": 3235503.70728,
+"freq_rel": 0.32664065410482146
+},
+"YBUSDT": {
+"count": 158912,
+"quoteVolume": 4209106.68271,
+"freq_rel": 1.038620157774684
+},
+"LINEAUSDT": {
+"count": 113921,
+"quoteVolume": 4962658.956879,
+"freq_rel": 0.7445670999915034
+},
+"ARKUSDT": {
+"count": 62324,
+"quoteVolume": 2261242.3492,
+"freq_rel": 0.4073384182009503
+},
+"BMTUSDT": {
+"count": 92114,
+"quoteVolume": 2939767.14405,
+"freq_rel": 0.602040482866349
+},
+"AVAXUSDT": {
+"count": 806980,
+"quoteVolume": 101957299.136,
+"freq_rel": 5.2742756677973635
+},
+"PARTIUSDT": {
+"count": 232967,
+"quoteVolume": 8973693.10742,
+"freq_rel": 1.5226302752233616
+},
+"MARSCOINUSDT": {
+"count": 314144,
+"quoteVolume": 19621035.01388,
+"freq_rel": 2.053188499571904
+},
+"ZENUSDT": {
+"count": 197728,
+"quoteVolume": 13200043.835,
+"freq_rel": 1.292314529780462
+},
+"INITUSDT": {
+"count": 415570,
+"quoteVolume": 15148457.58125,
+"freq_rel": 2.7160905341725328
+},
+"WLFIUSDT": {
+"count": 560523,
+"quoteVolume": 73657231.77544,
+"freq_rel": 3.663477186721829
+},
+"RAREUSDT": {
+"count": 78167,
+"quoteVolume": 3612727.21092,
+"freq_rel": 0.5108854074756705
+},
+"ALLOUSDT": {
+"count": 111126,
+"quoteVolume": 4423197.29743,
+"freq_rel": 0.7262994843238368
+},
+"AAVEUSDT": {
+"count": 953968,
+"quoteVolume": 93067305.496,
+"freq_rel": 6.234962713149415
+},
+"MAGICUSDT": {
+"count": 255378,
+"quoteVolume": 9021196.295906,
+"freq_rel": 1.6691045273622085
+},
+"SENTUSDT": {
+"count": 139161,
+"quoteVolume": 5667058.78525,
+"freq_rel": 0.9095311856630263
+},
+"HEIUSDT": {
+"count": 106525,
+"quoteVolume": 2740631.434687,
+"freq_rel": 0.6962281785324471
+},
+"CRVUSDT": {
+"count": 289391,
+"quoteVolume": 31857174.38749,
+"freq_rel": 1.8914073580256596
+},
+"VTHOUSDT": {
+"count": 62543,
+"quoteVolume": 2230354.5896024,
+"freq_rel": 0.4087697626843918
+},
+"ADAUSDT": {
+"count": 736168,
+"quoteVolume": 238507125.5447,
+"freq_rel": 4.811461213178826
+},
+"EIGENUSDT": {
+"count": 158395,
+"quoteVolume": 14650286.71338,
+"freq_rel": 1.0352411390626328
+},
+"GRAMUSDT": {
+"count": 171808,
+"quoteVolume": 27673193.0792,
+"freq_rel": 1.1229060868087555
+},
+"RUNEUSDT": {
+"count": 117504,
+"quoteVolume": 5798869.6225,
+"freq_rel": 0.7679849414717358
+},
+"BIGTIMEUSDT": {
+"count": 840349,
+"quoteVolume": 38924706.039883,
+"freq_rel": 5.492369430664758
+},
+"PENDLEUSDT": {
+"count": 234123,
+"quoteVolume": 10215768.0041,
+"freq_rel": 1.530185682633674
+},
+"WLDUSDT": {
+"count": 763576,
+"quoteVolume": 131569844.9889,
+"freq_rel": 4.990594955654465
+},
+"METUSDT": {
+"count": 83121,
+"quoteVolume": 5341490.6774,
+"freq_rel": 0.5432638575714202
+},
+"SOPHUSDT": {
+"count": 92210,
+"quoteVolume": 4099914.455952,
+"freq_rel": 0.602667921544022
+},
+"PUMPUSDT": {
+"count": 733321,
+"quoteVolume": 99890618.728758,
+"freq_rel": 4.792853734894087
+},
+"1INCHUSDT": {
+"count": 85180,
+"quoteVolume": 2733001.90524,
+"freq_rel": 0.5567211100435939
+},
+"CVXUSDT": {
+"count": 106209,
+"quoteVolume": 2863635.6545,
+"freq_rel": 0.6941628595517735
+},
+"ROSEUSDT": {
+"count": 98393,
+"quoteVolume": 2349879.474036,
+"freq_rel": 0.6430788938778979
+},
+"STOUSDT": {
+"count": 107820,
+"quoteVolume": 2173815.56288,
+"freq_rel": 0.7046920648614733
+},
+"SUSHIUSDT": {
+"count": 160791,
+"quoteVolume": 5267357.8472,
+"freq_rel": 1.0509009627262211
+},
+"HOMEUSDT": {
+"count": 86101,
+"quoteVolume": 3124609.379707,
+"freq_rel": 0.5627405998575191
+},
+"NXPCUSDT": {
+"count": 57956,
+"quoteVolume": 1979951.3257,
+"freq_rel": 0.3787899583668294
+},
+"NMRUSDT": {
+"count": 92465,
+"quoteVolume": 2593237.0949,
+"freq_rel": 0.6043345555315909
+},
+"ALICEUSDT": {
+"count": 109161,
+"quoteVolume": 2579599.26804,
+"freq_rel": 0.7134565988902178
+},
+"KERNELUSDT": {
+"count": 54982,
+"quoteVolume": 1800896.3753,
+"freq_rel": 0.359352430998085
+},
+"TWTUSDT": {
+"count": 138503,
+"quoteVolume": 2805597.3574,
+"freq_rel": 0.9052306163931426
+},
+"JSTUSDT": {
+"count": 171901,
+"quoteVolume": 7617444.04791,
+"freq_rel": 1.1235139180277511
+},
+"STRKUSDT": {
+"count": 7427764,
+"quoteVolume": 769793424.826223,
+"freq_rel": 48.546525231531405
+},
+"PLUMEUSDT": {
+"count": 90424,
+"quoteVolume": 5405521.17419,
+"freq_rel": 0.5909949478114809
+},
+"ACTUSDT": {
+"count": 839773,
+"quoteVolume": 40633847.369475,
+"freq_rel": 5.48860479859872
+},
+"RVNUSDT": {
+"count": 64360,
+"quoteVolume": 3269103.972252,
+"freq_rel": 0.4206453468232649
+},
+"MANAUSDT": {
+"count": 103877,
+"quoteVolume": 4832330.98517,
+"freq_rel": 0.6789213283399672
+},
+"PHAUSDT": {
+"count": 72208,
+"quoteVolume": 2916190.32228,
+"freq_rel": 0.4719384587230316
+},
+"MONUSDT": {
+"count": 187653,
+"quoteVolume": 17438678.23851,
+"freq_rel": 1.2264661477225938
+},
+"EULUSDT": {
+"count": 707889,
+"quoteVolume": 46849475.99041,
+"freq_rel": 4.626634771867218
+},
+"SEIUSDT": {
+"count": 209613,
+"quoteVolume": 13556402.42221,
+"freq_rel": 1.3699927452402894
+},
+"ALGOUSDT": {
+"count": 3517747,
+"quoteVolume": 252873592.316266,
+"freq_rel": 22.99135964654288
+},
+"INJUSDT": {
+"count": 1030969,
+"quoteVolume": 98907894.1206,
+"freq_rel": 6.738227355019182
+},
+"PROMUSDT": {
+"count": 265303,
+"quoteVolume": 10968694.0411,
+"freq_rel": 1.7339725364862126
+},
+"ARUSDT": {
+"count": 126653,
+"quoteVolume": 7581597.627,
+"freq_rel": 0.8277811546178833
+},
+"ORDIUSDT": {
+"count": 157432,
+"quoteVolume": 9767343.8744,
+"freq_rel": 1.0289471448272256
+},
+"ACEUSDT": {
+"count": 160991,
+"quoteVolume": 5248718.032571,
+"freq_rel": 1.0522081266380399
+},
+"SYNUSDT": {
+"count": 145550,
+"quoteVolume": 3638200.5879,
+"freq_rel": 0.9512885368260753
+},
+"TRXUSDT": {
+"count": 560639,
+"quoteVolume": 82119555.83611,
+"freq_rel": 3.664235341790684
+},
+"ETHFIUSDT": {
+"count": 387965,
+"quoteVolume": 24240866.45977,
+"freq_rel": 2.5356692352437533
+},
+"ENSOUSDT": {
+"count": 93339,
+"quoteVolume": 3453717.02135,
+"freq_rel": 0.6100468618262387
+},
+"MIRAUSDT": {
+"count": 97922,
+"quoteVolume": 1946458.38616,
+"freq_rel": 0.6400005228655647
+},
+"BANKUSDT": {
+"count": 143731,
+"quoteVolume": 8756595.62967,
+"freq_rel": 0.939399881048084
+},
+"AVNTUSDT": {
+"count": 127799,
+"quoteVolume": 3498708.26994,
+"freq_rel": 0.8352712038326046
+},
+"MEMEUSDT": {
+"count": 3028998,
+"quoteVolume": 167177335.5260703,
+"freq_rel": 19.796984372855434
+},
+"REZUSDT": {
+"count": 110354,
+"quoteVolume": 3732958.695413,
+"freq_rel": 0.7212538316242165
+},
+"CFXUSDT": {
+"count": 110075,
+"quoteVolume": 7001688.33124,
+"freq_rel": 0.7194303379672294
+},
+"ONEUSDT": {
+"count": 184447,
+"quoteVolume": 7071345.5813712,
+"freq_rel": 1.2055123102161396
+},
+"FOGOUSDT": {
+"count": 109121,
+"quoteVolume": 5422965.414364,
+"freq_rel": 0.713195166107854
+},
+"1000SHIBUSDT": {
+"count": 398893,
+"quoteVolume": 48764655.618954,
+"freq_rel": 2.6070926713855282
+},
+"CHZUSDT": {
+"count": 78019,
+"quoteVolume": 6704174.6662,
+"freq_rel": 0.5099181061809246
+},
+"USUALUSDT": {
+"count": 157947,
+"quoteVolume": 6113676.324501,
+"freq_rel": 1.0323130919001589
+},
+"API3USDT": {
+"count": 66166,
+"quoteVolume": 1543139.0978,
+"freq_rel": 0.43244903694698794
+},
+"FORMUSDT": {
+"count": 116853,
+"quoteVolume": 2022695.37994,
+"freq_rel": 0.7637301229387659
+},
+"XTZUSDT": {
+"count": 95781,
+"quoteVolume": 3327361.23043,
+"freq_rel": 0.6260073331895453
+},
+"VETUSDT": {
+"count": 150706,
+"quoteVolume": 6860982.340307,
+"freq_rel": 0.9849872224727619
+},
+"OPENUSDT": {
+"count": 107110,
+"quoteVolume": 1912934.73973,
+"freq_rel": 0.7000516329745169
+},
+"UNIUSDT": {
+"count": 931206,
+"quoteVolume": 163971102.41,
+"freq_rel": 6.0861943883453264
+},
+"VIRTUALUSDT": {
+"count": 228919,
+"quoteVolume": 15029559.78478,
+"freq_rel": 1.4961732776481507
+},
+"PIXELUSDT": {
+"count": 56691,
+"quoteVolume": 2599503.753203,
+"freq_rel": 0.370522146624576
+},
+"DASHUSDT": {
+"count": 285698,
+"quoteVolume": 25070294.19,
+"freq_rel": 1.867270576393927
+},
+"KAITOUSDT": {
+"count": 107766,
+"quoteVolume": 5643867.78697,
+"freq_rel": 0.7043391306052823
+},
+"TRBUSDT": {
+"count": 134420,
+"quoteVolume": 6313074.168,
+"freq_rel": 0.8785448651333634
+},
+"XPLUSDT": {
+"count": 1197674,
+"quoteVolume": 64811947.92698,
+"freq_rel": 7.827781154617884
+},
+"PNUTUSDT": {
+"count": 117225,
+"quoteVolume": 7014954.21627,
+"freq_rel": 0.7661614478147487
+},
+"TREEUSDT": {
+"count": 45564,
+"quoteVolume": 2438960.57927,
+"freq_rel": 0.29779808239054134
+},
+"BIOUSDT": {
+"count": 111251,
+"quoteVolume": 3899501.41204,
+"freq_rel": 0.7271164617687235
+},
+"KAVAUSDT": {
+"count": 257410,
+"quoteVolume": 15120035.146659,
+"freq_rel": 1.6823853127062869
+},
+"DEXEUSDT": {
+"count": 115675,
+"quoteVolume": 4222572.18835,
+"freq_rel": 0.7560309274981536
+},
+"CKBUSDT": {
+"count": 6377583,
+"quoteVolume": 436332699.91059,
+"freq_rel": 41.68273171114292
+},
+"GASUSDT": {
+"count": 64935,
+"quoteVolume": 2856092.6879,
+"freq_rel": 0.42440344306974376
+},
+"SYRUPUSDT": {
+"count": 144450,
+"quoteVolume": 4557192.52634,
+"freq_rel": 0.9440991353110724
+},
+"FFUSDT": {
+"count": 118829,
+"quoteVolume": 3719055.51873,
+"freq_rel": 0.7766449023875349
+},
+"ZROUSDT": {
+"count": 949533,
+"quoteVolume": 40986420.15744,
+"freq_rel": 6.205976353404835
+},
+"TRUMPUSDT": {
+"count": 496855,
+"quoteVolume": 113968470.50534,
+"freq_rel": 3.247354627033457
+},
+"SPKUSDT": {
+"count": 70797,
+"quoteVolume": 3454039.69743,
+"freq_rel": 0.4627164173251505
+},
+"STXUSDT": {
+"count": 179135,
+"quoteVolume": 9483124.2643,
+"freq_rel": 1.1707940367182343
+},
+"BOMEUSDT": {
+"count": 255892,
+"quoteVolume": 11956789.5550195,
+"freq_rel": 1.6724639386155826
+},
+"KAIAUSDT": {
+"count": 93878,
+"quoteVolume": 2478737.21247,
+"freq_rel": 0.6135696685685902
+},
+"NIGHTUSDT": {
+"count": 255041,
+"quoteVolume": 13398576.68894,
+"freq_rel": 1.666901956170794
+},
+"USDCUSDT": {
+"count": 36210,
+"quoteVolume": 5915788.352321,
+"freq_rel": 0.23666202623477972
+},
+"RSRUSDT": {
+"count": 71229,
+"quoteVolume": 3808419.298786,
+"freq_rel": 0.46553989137467894
+},
+"FETUSDT": {
+"count": 282555,
+"quoteVolume": 36814133.405,
+"freq_rel": 1.8467284955196956
+},
+"PAXGUSDT": {
+"count": 145192,
+"quoteVolume": 45105973.3107,
+"freq_rel": 0.9489487134239198
+},
+"APEUSDT": {
+"count": 157566,
+"quoteVolume": 16607693.7218,
+"freq_rel": 1.0298229446481442
+},
+"SUNUSDT": {
+"count": 52777,
+"quoteVolume": 1931152.936928,
+"freq_rel": 0.3449409488702836
+},
+"CFGUSDT": {
+"count": 198146,
+"quoteVolume": 6675880.95172,
+"freq_rel": 1.295046502356163
+},
+"COTIUSDT": {
+"count": 129770,
+"quoteVolume": 4359271.573672,
+"freq_rel": 0.8481533041835781
+},
+"MINAUSDT": {
+"count": 89202,
+"quoteVolume": 3393484.82297,
+"freq_rel": 0.5830081763102685
+},
+"ZKPUSDT": {
+"count": 130721,
+"quoteVolume": 4029901.27743,
+"freq_rel": 0.8543688685842761
+},
+"MUBARAKUSDT": {
+"count": 130285,
+"quoteVolume": 5253934.96703,
+"freq_rel": 0.8515192512565113
+},
+"WIFUSDT": {
+"count": 237901,
+"quoteVolume": 21624707.17449,
+"freq_rel": 1.5548780089279295
+},
+"AVAUSDT": {
+"count": 57163,
+"quoteVolume": 1151397.78432,
+"freq_rel": 0.37360705345646816
+},
+"ENSUSDT": {
+"count": 119356,
+"quoteVolume": 5126505.004,
+"freq_rel": 0.7800892792951772
+},
+"CHIPUSDT": {
+"count": 163410,
+"quoteVolume": 8196886.14218,
+"freq_rel": 1.0680182741514872
+},
+"ARBUSDT": {
+"count": 1506956,
+"quoteVolume": 89075524.723763,
+"freq_rel": 9.849192499493475
+},
+"2ZUSDT": {
+"count": 80228,
+"quoteVolume": 2437734.89295,
+"freq_rel": 0.5243557315869624
+},
+"OPNUSDT": {
+"count": 62008,
+"quoteVolume": 4462050.95174,
+"freq_rel": 0.4052730992202767
+},
+"XAUTUSDT": {
+"count": 151263,
+"quoteVolume": 24119739.94,
+"freq_rel": 0.9886276739671771
+},
+"ATOMUSDT": {
+"count": 153003,
+"quoteVolume": 15020038.1,
+"freq_rel": 1.0
+},
+"DOTUSDT": {
+"count": 760889,
+"quoteVolume": 62323616.65644,
+"freq_rel": 4.97303320849918
+},
+"LTCUSDT": {
+"count": 641442,
+"quoteVolume": 111865014.26,
+"freq_rel": 4.192349169624125
+},
+"PENGUUSDT": {
+"count": 571390,
+"quoteVolume": 37096796.214681,
+"freq_rel": 3.7345019378704993
+},
+"OPUSDT": {
+"count": 540082,
+"quoteVolume": 33141348.897873,
+"freq_rel": 3.5298784991143966
+},
+"NEOUSDT": {
+"count": 61470,
+"quoteVolume": 3404579.201,
+"freq_rel": 0.4017568282974844
+},
+"GIGGLEUSDT": {
+"count": 208285,
+"quoteVolume": 7346092.7787,
+"freq_rel": 1.361313176865813
+},
+"REUSDT": {
+"count": 114536,
+"quoteVolume": 4144808.0099,
+"freq_rel": 0.748586629020346
+},
+"RENDERUSDT": {
+"count": 159949,
+"quoteVolume": 16355967.5719,
+"freq_rel": 1.0453978026574642
+},
+"TIAUSDT": {
+"count": 361399,
+"quoteVolume": 27988180.1236,
+"freq_rel": 2.3620386528368726
+},
+"HBARUSDT": {
+"count": 1058669,
+"quoteVolume": 88424748.13685,
+"freq_rel": 6.919269556806076
+},
+"SAGAUSDT": {
+"count": 78506,
+"quoteVolume": 3433981.17466,
+"freq_rel": 0.5131010503062031
+},
+"PORTALUSDT": {
+"count": 196203,
+"quoteVolume": 8388013.135447,
+"freq_rel": 1.282347404952844
+},
+"SNXUSDT": {
+"count": 89561,
+"quoteVolume": 3069778.25456,
+"freq_rel": 0.585354535531983
+},
+"MMTUSDT": {
+"count": 283471,
+"quoteVolume": 25606236.1527,
+"freq_rel": 1.8527153062358255
+}
+},
+"top10_by_turnover": [
+"STRKUSDT",
+"CKBUSDT",
+"ALGOUSDT",
+"ADAUSDT",
+"SUIUSDT",
+"ENAUSDT",
+"LINKUSDT",
+"MEMEUSDT",
+"UNIUSDT",
+"WLDUSDT"
+]
+}

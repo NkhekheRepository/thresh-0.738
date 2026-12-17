@@ -1,0 +1,21 @@
+# Pinned runtime for the Alpha5 + Bybit mirror + Command Center bundle.
+# Versions match the live .venv on the reference machine (Python 3.12.8).
+
+# --- bot runtime (alpha5_dry_runner.py, pricefeed.py, alpha4_bybit_mirror.py) ---
+requests==2.34.2
+numpy==2.5.3
+scipy==1.18.1
+joblib==1.6.0
+scikit-learn==1.9.1
+python-dotenv==1.2.3
+matplotlib==3.11.2
+
+# --- Alpha Command Center (fastapi backend + streamlit frontend) ---
+fastapi==0.141.1
+uvicorn==0.53.0
+pydantic==2.13.5
+pandas==3.0.5
+pyarrow==25.0.1
+plotly==7.0.0
+streamlit==1.63.0
+orjson==3.13.0

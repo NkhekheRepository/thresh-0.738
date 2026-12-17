@@ -1,0 +1,286 @@
+{
+  "COMMAND_CENTER_RELEASE_ID": "CC-2026-09-24-01",
+  "validation_timestamp_utc": "2026-09-24T06:40:50.881870+00:00",
+  "alpha_system_commit": "3cc52c507185ea3f38f028a508715f35607b5a33",
+  "alpha_system_branch": "unify/framework",
+  "dashboard_source_fingerprint_sha256": "51f58d3c114de71a23878dc869f97efc72d598879ef300cbd674ab898e65d287",
+  "dashboard_source_state": "unversioned (not a git repository)",
+  "api_contract_baseline": {
+    "total_operations": 41,
+    "get_operations": 37,
+    "post_operations": 4,
+    "routes": [
+      {
+        "method": "GET",
+        "path": "/alerts",
+        "handler": "get_alerts"
+      },
+      {
+        "method": "GET",
+        "path": "/analytics",
+        "handler": "get_analytics"
+      },
+      {
+        "method": "GET",
+        "path": "/attribution",
+        "handler": "get_attribution"
+      },
+      {
+        "method": "GET",
+        "path": "/balance",
+        "handler": "get_balance"
+      },
+      {
+        "method": "GET",
+        "path": "/benchmark",
+        "handler": "get_benchmark"
+      },
+      {
+        "method": "GET",
+        "path": "/botlogs",
+        "handler": "get_botlogs"
+      },
+      {
+        "method": "POST",
+        "path": "/command",
+        "handler": "send_command"
+      },
+      {
+        "method": "GET",
+        "path": "/daily",
+        "handler": "get_daily"
+      },
+      {
+        "method": "GET",
+        "path": "/decisions",
+        "handler": "get_decisions"
+      },
+      {
+        "method": "GET",
+        "path": "/entries",
+        "handler": "get_entries"
+      },
+      {
+        "method": "GET",
+        "path": "/events",
+        "handler": "get_events"
+      },
+      {
+        "method": "GET",
+        "path": "/exits",
+        "handler": "get_exits"
+      },
+      {
+        "method": "GET",
+        "path": "/fleet",
+        "handler": "get_fleet"
+      },
+      {
+        "method": "GET",
+        "path": "/fleet_health",
+        "handler": "get_fleet_health"
+      },
+      {
+        "method": "GET",
+        "path": "/funnel",
+        "handler": "get_funnel"
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "handler": "health_check"
+      },
+      {
+        "method": "GET",
+        "path": "/history",
+        "handler": "get_history"
+      },
+      {
+        "method": "GET",
+        "path": "/integrity",
+        "handler": "get_integrity"
+      },
+      {
+        "method": "GET",
+        "path": "/klines",
+        "handler": "get_klines"
+      },
+      {
+        "method": "GET",
+        "path": "/logs",
+        "handler": "get_logs"
+      },
+      {
+        "method": "GET",
+        "path": "/metrics",
+        "handler": "get_metrics"
+      },
+      {
+        "method": "GET",
+        "path": "/mix_tags",
+        "handler": "get_mix_tags"
+      },
+      {
+        "method": "GET",
+        "path": "/model",
+        "handler": "get_model"
+      },
+      {
+        "method": "POST",
+        "path": "/model/promote",
+        "handler": "promote_model"
+      },
+      {
+        "method": "GET",
+        "path": "/model_candidate",
+        "handler": "get_model_candidate"
+      },
+      {
+        "method": "GET",
+        "path": "/monthly",
+        "handler": "get_monthly"
+      },
+      {
+        "method": "GET",
+        "path": "/omega",
+        "handler": "get_omega"
+      },
+      {
+        "method": "POST",
+        "path": "/omega/autonomy",
+        "handler": "set_autonomy"
+      },
+      {
+        "method": "POST",
+        "path": "/omega/blacklist/remove",
+        "handler": "remove_blacklist"
+      },
+      {
+        "method": "GET",
+        "path": "/pair_candles",
+        "handler": "get_pair_candles"
+      },
+      {
+        "method": "GET",
+        "path": "/performance",
+        "handler": "get_performance"
+      },
+      {
+        "method": "GET",
+        "path": "/reconciliation",
+        "handler": "get_reconciliation"
+      },
+      {
+        "method": "GET",
+        "path": "/release",
+        "handler": "get_release"
+      },
+      {
+        "method": "GET",
+        "path": "/research",
+        "handler": "get_research"
+      },
+      {
+        "method": "GET",
+        "path": "/risk",
+        "handler": "get_risk"
+      },
+      {
+        "method": "GET",
+        "path": "/state",
+        "handler": "get_state"
+      },
+      {
+        "method": "GET",
+        "path": "/stats",
+        "handler": "get_stats"
+      },
+      {
+        "method": "GET",
+        "path": "/system",
+        "handler": "get_system"
+      },
+      {
+        "method": "GET",
+        "path": "/ticker",
+        "handler": "get_ticker"
+      },
+      {
+        "method": "GET",
+        "path": "/universe",
+        "handler": "get_universe"
+      },
+      {
+        "method": "GET",
+        "path": "/weekly",
+        "handler": "get_weekly"
+      }
+    ]
+  },
+  "metric_registry": {
+    "file": "METRIC_REGISTRY.md",
+    "exists": true,
+    "bytes": 13923,
+    "sha256": "b206aede5355d6e2104717ef2fe3ba4741a5461676a408d8edf13ff331cc4614"
+  },
+  "test_baseline": {
+    "alpha_system": {
+      "command": "python -m pytest tests/",
+      "passed": 525,
+      "failed": 0,
+      "skipped": 4,
+      "errors": 0,
+      "skip_reasons": [
+        "tg_bot_alpha2 retired 2026-09-18 (import guard)",
+        "alpha8 ALPHA8_LIVE opt-in not set (paper-only guard)",
+        "alpha8 has no compute_bracket helper",
+        "alphax has no compute_bracket helper"
+      ]
+    },
+    "command_center": {
+      "command": "python -m pytest tests/test_commandcenter_phase1.py",
+      "passed": 22,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "alpha_stack_backend": {
+      "command": "npm test",
+      "passed": 54,
+      "failed": 0,
+      "test_files": 6
+    }
+  },
+  "known_limitations": [
+    "per-decision probability ledger absent (NOT TELEMETRIED)",
+    "order-ID ledger absent (NOT TELEMETRIED)",
+    "execution ledger (fills/latency/slippage) absent (NOT TELEMETRIED)",
+    "K/H/TP/SL runtime values UNKNOWN-by-design (runner import mutex guard, never bypassed)",
+    "dashboard has no version control (intentionally unversioned; identity = source fingerprint)",
+    "correlation + model/feature drift not telemetered (no validated telemetry)",
+    "alpha_system working tree is pre-existing dirty user state (not a Command Center artifact)"
+  ],
+  "notes": "Read-only observability surface. No second source of truth. New endpoints are GET-only; the 4 POST control routes are pre-existing and unchanged.",
+  "fingerprint_inputs": [
+    "backend.py:e120f084e89f7fa4fee7a0e44f5b44339941559ec28753ff39eeaed5ec0fa3df",
+    "frontend.py:477824b4891f119b680b55567cd07a38b1ac5b55ec2b5a514c0582936f4966ed",
+    "live_account.py:3533b03309b51a931407b3a3bc7096cc424ca09c0ea5c248d9f3cc312242a574",
+    "pages\\0_Bot_Overview.py:997203b42d343f71757a0bbcd6a085df1318d09569b52cf3b171c6ae52d07f43",
+    "pages\\10_Decisions.py:55ccd0937ff8793fb1c841d6afe4b53edb5e38111106093778a653208d762105",
+    "pages\\11_Integrity.py:06d9cdd4389e33bb1506fb4534de22297bb20f119e7adc8b1aff80ddb92d41f7",
+    "pages\\12_Attribution.py:18c746c2a30d2be726c353abf24f5c40f77cce6947b85ca0bf68bab95dcfb15a",
+    "pages\\13_Research.py:8ffe953a5bbce228f2d0e36e8b980a5812825a92c65cc8c45b90b3538f3d2d9a",
+    "pages\\1_Performance.py:4b6037b5fc8e6fe176ae5e88ddbfc6a9a49df3c265df7b281ff654cd00d5e56f",
+    "pages\\2_Risk.py:eb4b6f02049545d3fd58173319c68b1765145ecc3112a324ca1a893bfe8fe82a",
+    "pages\\3_Flow_Signals.py:62f861f1b73e922405db258b05dbd4b197d6732fd809669247af4630509e7c99",
+    "pages\\4_Model.py:3ef16fc8dfed4bcebd2de0ff5b26d70966dd4ac03af6ce3f03be34020799d7dc",
+    "pages\\5_Operations.py:34e36c86fd53a891bb94c9e71f354aff1c9b0413ee3154f8e494454afdb8a5cf",
+    "pages\\6_Trades.py:5c831b9b1b409b5f0cc4ec7d44c364e2bab95e8a7c9f442dce0386fd386484d3",
+    "pages\\7_Settings.py:39e53b9f09dbcaf05df6ca4fa429a131d9012426c2f502ccb0357334e7ee9149",
+    "pages\\8_Omega.py:311e5fc0076b03de97784a58509a2b500f012b37c1c133da89ccae8bb837a1a6",
+    "pages\\9_Observability.py:80c816cbf7e4b09dc1451b3ee77831328fd9471e402d5cb8e7d4824e705437ec",
+    "panels.py:c60dab5c92865e4eb8560ed5afd1de8c1088c3493355ee9636bb5f38dacb50d1",
+    "release_manifest.py:bd3769cda3096a2302ac2272323509229502b3993fa8fd05a6c67ee6114e61fc",
+    "start_dashboard.ps1:a4bf5b8f03dfaed2ffefb7fcdb25c674fe61c4ca47629b38a6b0f7458bbcb31f"
+  ]
+}

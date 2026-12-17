@@ -1,0 +1,47 @@
+services:
+  alpha3-runner:
+    build: .
+    image: alpha_system:alpha3
+    container_name: alpha3-runner
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      BINANCE_USE_TESTNET: "false"
+      BINANCE_DEMO_LIVE: "false"
+      TRADING_MODE: "testnet"
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - dry_data:/app/dry_data
+      - ./models:/app/models:ro
+    command: ["python", "alpha3_dry_runner.py", "--stake", "0.20", "--leverage", "20"]
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  alpha3-bot:
+    build: .
+    image: alpha_system:alpha3
+    container_name: alpha3-bot
+    restart: unless-stopped
+    depends_on:
+      - alpha3-runner
+    env_file: .env
+    environment:
+      BINANCE_USE_TESTNET: "false"
+      BINANCE_DEMO_LIVE: "false"
+      TRADING_MODE: "testnet"
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - dry_data:/app/dry_data
+      - ./models:/app/models:ro
+    command: ["python", "tg_bot_alpha2.py"]
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  dry_data:

@@ -1,0 +1,91 @@
+{
+  "_doc": "Canonical live configuration for the Alpha5 -> Alpha4 Bybit mirror stack. Source of truth for the deploy bundle. Mirrors the committed repo at branch fix/meta-audit-2026-12-16 plus the operator overrides listed below.",
+  "generated": "2026-12-17",
+  "repo_branch": "fix/meta-audit-2026-12-16",
+  "model": {
+    "path": "models/meta_labeler.joblib",
+    "sha256": "4F32F7D208CC0B5A9E450E20BB04D9C3EB7E7E71A90007E76F16E8F3DD2915A3",
+    "size_bytes": 519582,
+    "trained_on": "MC-E001 retrain",
+    "config": {"K": 60, "H": 100, "TP_PCT": 0.03, "SL_PCT": 0.015, "FEE_RATE": 0.0005},
+    "artifact_threshold": 0.5,
+    "features": 36,
+    "note": "Uncommitted working-tree artifact; the deploy bundle seeds this exact file. Live gate comes from META_THRESHOLD, not artifact threshold."
+  },
+  "alpha5": {
+    "entry": "alpha5_dry_runner.py",
+    "args": ["-u", "alpha5_dry_runner.py", "--stake", "0.12", "--leverage", "20"],
+    "env": {
+      "TRADING_MODE": "paper",
+      "BINANCE_USE_LIVE": "false",
+      "BINANCE_USE_TESTNET": "false",
+      "BINANCE_DEMO_LIVE": "false",
+      "ALPHA5_LIVE": "false",
+      "ALPHA5_TESTNET_LIVE": "false",
+      "ALPHA4_TESTNET_LIVE": "false",
+      "ALPHA5_ALLOW_ROTATE": "0",
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONPATH": ".",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2"
+    },
+    "constants": {
+      "K": 60,
+      "H": 2500,
+      "INTERVAL": 15,
+      "BAR_SECONDS": 60,
+      "WARMUP": 200,
+      "MAX_CONSEC": 3,
+      "COOLDOWN": 50,
+      "MAX_OPEN_POSITIONS": 10,
+      "ROTATE_ENABLED": false,
+      "STAKE_PCT": 0.12,
+      "WIN_PCT": 0.053,
+      "LOSS_PCT": -0.028,
+      "META_THRESHOLD": 0.738,
+      "SHORT_MIN_PROB": 0.738,
+      "CAP": 100.0,
+      "LEVERAGE": 20
+    },
+    "tune_file": "dry_data/alpha5_tune.json",
+    "tune_threshold": 0.738
+  },
+  "mirror": {
+    "entry": "alpha4_bybit_mirror.py",
+    "args": ["-u", "alpha4_bybit_mirror.py"],
+    "env": {
+      "ALPHA4_BYBIT_AUTOTRADE": "true",
+      "ALPHA4_SIGNAL_STATE": "dry_data\\alpha5_state.json",
+      "ALPHA4_BYBIT_LEVERAGE": "20",
+      "ALPHA4_BYBIT_MARGIN_PER_LEG": "0",
+      "ALPHA4_BYBIT_MARGIN_BUFFER": "0.30",
+      "ALPHA4_BYBIT_PER_LEG_PCT": "0.25",
+      "ALPHA4_BYBIT_MAX_TOTAL_NOTIONAL": "500",
+      "ALPHA4_BYBIT_MAX_TICKET_MARGIN": "0",
+      "ALPHA4_BYBIT_TP_PCT": "0.03",
+      "ALPHA4_BYBIT_SL_PCT": "0.02",
+      "ALPHA4_BYBIT_DD_HALT_PCT": "2.0",
+      "ALPHA4_EXTERNAL_CLOSED_TTL": "900",
+      "ALPHA4_MAX_SIGNAL_AGE_S": "3600",
+      "ALPHA4_MAX_ENTRY_DRIFT_PCT": "0.005",
+      "ALPHA4_NO_SHORTS": "1",
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONPATH": "."
+    },
+    "poll_seconds": 10,
+    "stale_paper_ms": 180000,
+    "lock": "dry_data/alpha4_bybit_mirror.lock",
+    "state": "dry_data/alpha4_bybit_mirror_state.json"
+  },
+  "pricefeed": {
+    "entry": "pricefeed.py",
+    "args": ["pricefeed.py", "--base", "https://fapi.binance.com/fapi/v1", "--interval", "20"],
+    "output_tape": "dry_data/price_tape/futures"
+  },
+  "dashboard": {
+    "dir": "deploy/live_bybit/web_dashboard",
+    "backend": {"cmd": "-m uvicorn backend:app --host 127.0.0.1 --port 8000", "port": 8000},
+    "frontend": {"cmd": "-m streamlit run frontend.py --server.port 8501 --server.headless true --server.address 0.0.0.0", "port": 8501}
+  }
+}
