@@ -9,6 +9,7 @@
 - **Canonical parameter values (JSON):** [`deploy/live_bybit/params.json`](deploy/live_bybit/params.json)
 - **Clone-and-run instructions:** [`deploy/live_bybit/README.md`](deploy/live_bybit/README.md)
 - **Validation & research hygiene (what is proven vs assumed):** [`VALIDATION.md`](VALIDATION.md)
+- **Drift detection, adaptive quantile thresholds & conformal selective risk:** [`docs/CONCEPT_DRIFT_CONFORMAL.md`](docs/CONCEPT_DRIFT_CONFORMAL.md)
 - **Security / secrets policy:** [`SECURITY.md`](SECURITY.md) · **Change history:** [`CHANGELOG.md`](CHANGELOG.md)
 - Legacy research docs: [`SYSTEM_DOCUMENTATION.md`](SYSTEM_DOCUMENTATION.md), [`VERSIONS.md`](VERSIONS.md), [`DEPLOY.md`](DEPLOY.md)
 

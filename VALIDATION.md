@@ -39,6 +39,9 @@ venue-connected.
 | Realism controls: fees, slippage, funding, SL/TP intrabar | Bybit fees visible in `closed-pnl` (`openFee + closeFee`); funding cache feeds paper PnL; paper barriers checked per tick in `scripts/barrier.py`; venue brackets TP 3% / SL 2% | **Operational, not backtested** — fee-inclusive accounting added after an earlier forecast excluded fees; no slippage model for paper fills; paper TP/SL differ from live by design |
 | Robustness / stress tests (fee shock, slippage shock, entry drift, volatility injection) | Entry drift guard `MAX_ENTRY_DRIFT_PCT=0.005`; `ALPHA4_BYBIT_MAX_TOTAL_NOTIONAL=500`; circuit breaker 3 losses / 50 bars | **Partial** — runtime guards only; no systematic stress scenarios |
 | Overfitting statistics (DSR, PSR, MinTRL, MinBTL, PBO/CSCV) | Not computed | **Absent** — priority P1 |
+| Concept-drift detection with autonomous thresholds | Read-only diagnostic `deploy/live_bybit/drift_conformal_diag.py`: score-distribution KS + calibration gap over 250-trade blocks, bootstrap p99 thresholds; applied in `docs/CONCEPT_DRIFT_CONFORMAL.md` | **Diagnostic only** — not wired to live gate/alerts; no feature-level (orderbook) monitor |
+| Coverage-constrained selective prediction via adaptive quantile thresholds | Same script: empirical score quantiles at 5/10/25/50% coverage on the last 2,000 closes | **Diagnostic only** — operator decision support |
+| Selective conformal risk control | Same script: Clopper-Pearson one-sided UCB over a threshold grid (loss = `pnl_pct ≤ 0`) | **Diagnostic only** — fees not in loss; exchangeability broken by detected score drift |
 | Regime segmentation | Runner records `regime` / `regime_confidence` per entry; `scripts/regime.py` | **Recorded, not gated** — no per-regime performance evaluation of the gate |
 | Cross-engine parity (Python ↔ Rust, `|Δ| ≤ 1e-3`) | Single Python implementation; paper↔venue reconciliation (`sync.in_sync`) in mirror state | **n/a** for research parity; operational reconciliation is file-based only |
 | Reproducibility: pinned deps, seeded artifacts, one-command repro | `deploy/live_bybit/requirements-live.txt`, model sha256 `4F32F7D2…15A3`, tuned `alpha5_tune.json`, `bootstrap.ps1` + `verify_live.ps1` | **Live-state reproducible** — but the seeded model is the uncommitted working-tree artifact; HEAD holds a different 2026-09-14 model (`OOF AUC 0.6621`, 5 folds 0.598–0.695) |
@@ -74,6 +77,28 @@ venue-connected.
   fees on a $0.60 gross day. Fee drag dominates small accounts; the mirror's
   `MAX_TICKET_MARGIN` knob (currently 0 = uncapped) is the right lever before
   scaling equity (pending operator decision).
+
+## 3b. Drift & conformal diagnostics applied (2026-12-17)
+
+`deploy/live_bybit/drift_conformal_diag.py` (read-only) computes, over the
+3,383 scored paper closes 2026-12-01 → 12-17:
+
+- **Score drift flagged**: KS = 0.4955 vs autonomous bootstrap p99 threshold
+  0.1065 (`p = 0.000`); mean score rose 0.702 → 0.729 across quartiles while
+  win rate fell 0.387 → 0.358.
+- **Calibration gap structural**: mean predicted probability is +0.30 to +0.37
+  above realised win rate in every quartile (barrier mismatch).
+- **Adaptive quantile thresholds** (last 2,000 closes): 5% coverage → 0.7452
+  (WR 0.360), 10% → 0.7433 (0.411), 25% → 0.7394 (0.407), 50% → 0.7321
+  (0.418). The live gate 0.738 sits at ~25–30% coverage; tightening the top
+  decile does not improve win rate.
+- **Selective conformal risk control** (`α=0.60`, `δ=0.10`): lowest passing
+  threshold 0.7373, coverage 30.1%, loss rate 57.9%, Clopper-Pearson UCB 59.9%.
+  No threshold certifies the ≈57.6% break-even loss ceiling (TP 3% / SL 2%,
+  ≈0.12%/trade fees).
+
+Details and operator workflow: [`docs/CONCEPT_DRIFT_CONFORMAL.md`](docs/CONCEPT_DRIFT_CONFORMAL.md).
+The gate remains operator-only at 0.738; the diagnostic never changes it.
 
 ## 4. Adoption roadmap
 

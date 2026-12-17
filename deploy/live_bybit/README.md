@@ -10,6 +10,7 @@ price feed, and the **Alpha Command Center** front end (`:8000` API +
 - Every parameter, guard, formula and runbook: [`LIVE_BOT_REFERENCE.md`](LIVE_BOT_REFERENCE.md)
 - Canonical parameter values: [`params.json`](params.json)
 - Validation status & research-hygiene gaps: [`../../VALIDATION.md`](../../VALIDATION.md)
+- Drift / conformal diagnostics: [`../../docs/CONCEPT_DRIFT_CONFORMAL.md`](../../docs/CONCEPT_DRIFT_CONFORMAL.md) — run `python deploy\live_bybit\drift_conformal_diag.py` (read-only)
 
 ## What gets cloned and what does not
 
