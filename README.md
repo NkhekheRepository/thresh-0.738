@@ -8,7 +8,24 @@
 - **Every parameter, guard, formula, runbook:** [`deploy/live_bybit/LIVE_BOT_REFERENCE.md`](deploy/live_bybit/LIVE_BOT_REFERENCE.md)
 - **Canonical parameter values (JSON):** [`deploy/live_bybit/params.json`](deploy/live_bybit/params.json)
 - **Clone-and-run instructions:** [`deploy/live_bybit/README.md`](deploy/live_bybit/README.md)
+- **Validation & research hygiene (what is proven vs assumed):** [`VALIDATION.md`](VALIDATION.md)
+- **Security / secrets policy:** [`SECURITY.md`](SECURITY.md) · **Change history:** [`CHANGELOG.md`](CHANGELOG.md)
 - Legacy research docs: [`SYSTEM_DOCUMENTATION.md`](SYSTEM_DOCUMENTATION.md), [`VERSIONS.md`](VERSIONS.md), [`DEPLOY.md`](DEPLOY.md)
+
+## What this is / what it isn't
+
+**Is:** the executable live-state snapshot of the Alpha 5 → Bybit mirror stack
+and its Command Center, reproducible from a fresh clone with pinned deps and a
+seeded model.
+
+**Isn't:** a validated edge, a walk-forward research result, or
+barrier-consistent. The gate (0.738) was an operator risk choice; the model was
+trained on different barriers (`H=100`, TP 3% / SL 1.5%); 7-day fee-inclusive
+PnL is −$1.26 over 488 closes. Validation conventions in this repo follow the
+[`DaruFinance/quant-research-framework`](https://github.com/DaruFinance/quant-research-framework)
+standard (strict no-look-ahead, walk-forward, realism controls, overfitting
+diagnostics); status per principle and the adoption roadmap are in
+[`VALIDATION.md`](VALIDATION.md).
 
 ## Stack at a glance
 

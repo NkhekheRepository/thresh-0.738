@@ -9,6 +9,7 @@ price feed, and the **Alpha Command Center** front end (`:8000` API +
 - Architecture: [`ARCHITECTURE.md`](ARCHITECTURE.md)
 - Every parameter, guard, formula and runbook: [`LIVE_BOT_REFERENCE.md`](LIVE_BOT_REFERENCE.md)
 - Canonical parameter values: [`params.json`](params.json)
+- Validation status & research-hygiene gaps: [`../../VALIDATION.md`](../../VALIDATION.md)
 
 ## What gets cloned and what does not
 
